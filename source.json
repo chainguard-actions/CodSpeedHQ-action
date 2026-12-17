@@ -1,6 +1,11 @@
 {
   "owner": "CodSpeedHQ",
   "repo": "action",
-  "version": "",
-  "url": "https://github.com/CodSpeedHQ/action"
+  "version": "v5.8.2",
+  "commit_sha": "3035313c2eadbc2a714709ef24bffd2f82b9c469",
+  "url": "https://github.com/CodSpeedHQ/action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
 }
